@@ -88,7 +88,7 @@
     "wreck": "^12.2.2"
   },
   "devDependencies": {
-    "angular": "1.5.6",
+    "angular": "1.8.3",
     "angular-animate": "1.5.6",
     "angular-cache": "3.2.4",
     "angular-cookies": "1.5.6",
